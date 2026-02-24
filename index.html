@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Body Tracking Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="container">
+    <video id="webcam" autoplay playsinline></video>
+    <canvas id="output-canvas"></canvas>
+    <div id="overlay">
+      <div id="status">Initializing...</div>
+      <div id="tracking-info"></div>
+    </div>
+  </div>
+  <div id="controls">
+    <label>
+      <input type="checkbox" id="toggle-face" checked>
+      Face
+    </label>
+    <label>
+      <input type="checkbox" id="toggle-pose">
+      Pose
+    </label>
+    <label>
+      <input type="checkbox" id="toggle-hands" checked>
+      Hands
+    </label>
+    <label>
+      <input type="checkbox" id="toggle-glow">
+      Glow Effect
+    </label>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
